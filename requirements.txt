@@ -1,0 +1,10 @@
+torch
+torchvision
+gradio
+numpy
+Pillow
+matplotlib
+tqdm
+PyYAML
+safetensors
+opencv-python-headless
